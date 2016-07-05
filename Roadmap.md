@@ -1,0 +1,14 @@
+## tpg offline 5
+
+**Progress:** In developement
+
+**Branch:** develop
+
+**Travis CI State:** [![Build Status](https://travis-ci.org/RemyDCF/tpg-offline.svg?branch=develop)](https://travis-ci.org/RemyDCF/tpg-offline)
+
+**Tasks:**
+
+- [ ] Add watchOS target
+- [X] Correct crash when loading RouteToStopViewController.swift
+- [X] Redesigne GUI for better readability and to make it more beautiful
+- [ ] Create new themes
