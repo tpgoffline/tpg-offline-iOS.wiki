@@ -2,8 +2,6 @@
 
 **Progress:** In internal testing
 
-**App Store progress:** Waiting for review
-
 **Branch:** develop
 
 **Pull Request:** None
