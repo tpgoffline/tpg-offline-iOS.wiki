@@ -1,8 +1,12 @@
 ## tpg offline 4
 
-**Progress:** In developement
+**Progress:** In internal testing
+
+**App Store progress:** Waiting for review
 
 **Branch:** develop
+
+**Pull Request:** None
 
 **Travis CI State:** [![Build Status](https://travis-ci.org/RemyDCF/tpg-offline.svg?branch=develop)](https://travis-ci.org/RemyDCF/tpg-offline)
 
