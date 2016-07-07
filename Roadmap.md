@@ -8,9 +8,9 @@
 
 **Tasks:**
 
-- [ ] Add watchOS target
+- [X] Add watchOS target
 - [X] Correct crash when loading RouteToStopViewController.swift
 - [X] Redesigne GUI for better readability and to make it more beautiful
 - [ ] Create new themes
 - [ ] Modify Search bars to transform accented characters to non-accented characters
-- [ ] Delete premium mode
+- [X] Delete premium mode
