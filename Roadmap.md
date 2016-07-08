@@ -1,12 +1,12 @@
 ## tpg offline 4
 
-**Progress:** In internal testing
+**Progress:** Released
 
-**Branch:** develop
+**Branch:** master
 
-**Pull Request:** None
+**Pull Request:** #2
 
-**Travis CI State:** [![Build Status](https://travis-ci.org/RemyDCF/tpg-offline.svg?branch=develop)](https://travis-ci.org/RemyDCF/tpg-offline)
+**Travis CI State:** [![Build Status](https://travis-ci.org/RemyDCF/tpg-offline.svg?branch=master)](https://travis-ci.org/RemyDCF/tpg-offline)
 
 **Tasks:**
 
